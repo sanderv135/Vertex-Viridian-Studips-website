@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VVS | Vertex Viridian Studios™</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --vvs-green: #1a4a44;
+            --vvs-bright: #2ecc71;
+            --vvs-dark: #0a1413;
+            --glass: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.1);
+        }
+
+        body {
+            background-color: var(--vvs-dark);
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(26, 74, 68, 0.3) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(46, 204, 113, 0.1) 0px, transparent 50%);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 60px 20px 40px 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.2);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .studio-logo {
+            width: 140px;
+            border-radius: 20px;
+            box-shadow: 0 0 40px rgba(46, 204, 113, 0.15);
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.2rem;
+            margin: 0;
+            background: linear-gradient(90deg, #fff, var(--vvs-bright));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+        }
+
+        .grid-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 1fr 300px;
+            gap: 25px;
+            padding: 0 20px;
+        }
+
+        .panel {
+            background: var(--glass);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 30px;
+            backdrop-filter: blur(12px);
+        }
+
+        .project-item {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(255,255,255,0.02);
+            border-radius: 15px;
+            border-left: 4px solid var(--vvs-bright);
+        }
+
+        .project-item h4 {
+            font-family: 'Orbitron', sans-serif;
+            color: var(--vvs-bright);
+            margin-top: 0;
+        }
+
+        .action-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: var(--vvs-bright);
+            color: var(--vvs-dark);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .action-btn:hover {
+            transform: scale(1.05);
+            background: #fff;
+        }
+
+        .social-btn {
+            display: block;
+            padding: 18px;
+            margin-bottom: 15px;
+            border-radius: 14px;
+            text-decoration: none;
+            color: white;
+            font-weight: 700;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .roblox { background: #00A2FF; }
+        .reddit { background: #FF4500; }
+
+        footer {
+            text-align: center;
+            padding: 60px;
+            font-size: 0.9rem;
+            color: #666;
+            font-family: 'Orbitron', sans-serif;
+        }
+
+        @media (max-width: 900px) {
+            .grid-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="Vertex.Veridian.Studios.png" alt="VVS Logo" class="studio-logo">
+    <h1>Vertex Viridian Studios™</h1>
+</header>
+
+<div class="grid-container">
+    
+    <main class="panel">
+        <h3>🚀 Current Projects</h3>
+        
+        <div class="projects-list">
+            <div class="project-item">
+                <h4>Website 1: Roblox home</h4>
+                <p>Visit roblox.com</p>
+                <a href="https://www.roblox.com/home">Launch Roblox</a>
+            </div>
+
+            <div class="project-item">
+                <h4>Project 02: ???</h4>
+                <p>Interactive social gaming experience. Join our community sessions.</p>
+                <a href="#" class="action-btn">Coming Soon</a>
+            </div>
+        </div>
+    </main>
+
+    <aside>
+        <div class="panel" style="margin-bottom: 25px;">
+            <h3>🔗 Links</h3>
+            <a href="https://www.roblox.com/communities/92361036/Vertex-Viridian-studios" class="social-btn roblox" target="_blank">Roblox Group</a>
+            <a href="https://www.reddit.com/r/VertexViridianStudios/" class="social-btn reddit" target="_blank">Reddit Community</a>
+        </div>
+
+        <div class="panel">
+            <h3>📂 Studio Info</h3>
+            <p style="font-size: 0.85rem; line-height: 1.6; color: #bbb;">
+                <strong>Lead:</strong> sanderv135<br>
+                <strong>Engine:</strong> Roblox / Web<br><br>
+                VVS™ focuses on community-driven experiences and high-quality Roblox development.
+            </p>
+        </div>
+    </aside>
+
+</div>
+
+<footer>
+    VERTEX VIRIDIAN STUDIOS™ 2026 | ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
